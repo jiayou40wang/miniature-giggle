@@ -1,0 +1,138 @@
+.tik {
+    width: 100%;
+    height: 80px;
+    border: 1px solid gray ;
+    position: absolute;
+    top: 70px;
+    right: 0px;
+}
+.fh {
+    font-size: 30px;
+    font-weight: 500;
+    position: absolute;
+    top: -5px;
+    left: 50px;
+    border-bottom: 2px solid #0ca3e1;
+} 
+.loa {
+    width: 1230px;
+    height: 80px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 0px;
+    left: 180px;
+}
+.loa button {
+    width: 150px;
+    height: 40px;
+    background-color: white;
+    border: 0px solid gray;
+    margin-left: 44px;
+    margin-top: 20px;
+}
+.loa button:hover {
+    background-color: #0ca3e1;
+    color:white;
+}
+.li {
+    width: 1300px;
+    height: 1000px;
+    border: 1px solid gray;
+    position: absolute;
+    top: 150px;
+    left: 50px;
+}
+.dla {
+    font-size: 30px;
+    font-weight: 400;
+    position: absolute;
+    top: 75px;
+    left: 600px;
+}
+
+/*问一*/
+.ewl {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 50px;
+    left: 20px;
+}
+/*问二*/
+.ewla {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 170px;
+    left: 20px;
+}
+/*问三*/
+.ewlb {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 290px;
+    left: 20px;
+}
+/*问四*/
+.ewlc {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 410px;
+    left: 20px;
+}
+
+/*问五*/
+.ewld {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 530px;
+    left: 20px;
+}
+/*问六*/
+.ewle {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 650px;
+    left: 20px;
+}
+/*问七*/
+.ewlf {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 770px;
+    left: 20px;
+}
+/*问八*/
+.ewlg {
+    width: 1260px;
+    height: 120px;
+    border: 0px solid gray;
+    position: absolute;
+    top: 890px;
+    left: 20px;
+}
+.bq {
+    width: 100%;
+    height: 80px;
+    background-color: rgb(0, 0, 0,0.6);
+    position: absolute;
+    top: 1170px;
+}
+.bz {
+    color: white;
+    position: absolute;
+    top: 10px;
+    left: 400px;
+}

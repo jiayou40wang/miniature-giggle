@@ -1,0 +1,323 @@
+.k1 {
+    width: 100%;
+    height: 500px;
+    border: 0px solid black;
+    position: absolute;
+    top: 70px;
+    left: 0px;
+}
+.i1 {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: -10px;
+}
+.h1 {
+    font-size: 25px;
+    color:#0ca3e1;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+.p1 {
+    font-size: 17px;
+    font-weight: 500;
+    color: gray;
+    position: absolute;
+    top: 70px;
+    left: 100px;
+    white-space: pre;
+}
+.l1 {
+    font-size: 15px;
+    color: black;
+    position: absolute;
+    top: 220px;
+    left: 100px;
+}
+.a1 {
+    color: black;
+    text-decoration: none;
+}
+.a1:hover {
+    text-decoration: underline;
+    color: rgb(187, 126, 5);
+}
+.l2 {
+    font-size: 15px;
+    color: black;
+    position: absolute;
+    top: 250px;
+    left: 100px;
+}
+.a2 {
+    color: black;
+    text-decoration: none;
+}
+.a2:hover {
+    text-decoration: underline;
+    color: rgb(187, 126, 5);
+}
+.k2 {
+    width: 100%;
+    height: 500px;
+    border: 0px solid black;
+    position: absolute;
+    top: 570px;
+}
+.i2 {
+    height: 90%;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
+.i3 {
+    height: 90%;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+/*第一*/
+.zk1 {
+    width: 250px;
+    height: 300px;
+    border: 1px solid gray;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    background-color: white;
+    z-index: 100;
+}
+.zk1:hover{
+    border: 3px solid #0ca3e1;
+    background-color: linear-gradient(to bottom, #0ca3e1, #ffffff);
+}
+.sl {
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid gray;
+}
+.z1 {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+}
+.po{
+    font-weight: 400;
+    position: absolute;
+    top: 0px;
+    left: 95px;
+}
+.lh {
+    font-size: 20px;
+    color: gray;
+    position: absolute;
+    top: 90px;
+    left: -50px;
+    white-space: pre;
+}
+.py {
+    text-decoration: none;
+    color: #0ca3e1;
+    position: absolute;
+    top: 270px;
+    right: 20px;
+}
+
+/*第二*/
+.zk1a {
+    width: 250px;
+    height: 300px;
+    border: 1px solid gray;
+    position: absolute;
+    top: 100px;
+    left: 430px;
+    background-color: white;
+    z-index: 100;
+}
+.zk1a:hover{
+    border: 3px solid #0ca3e1;
+    background-color: linear-gradient(to bottom, #0ca3e1, #ffffff);
+}
+.sla {
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid gray;
+}
+.z1a {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+}
+.poa{
+    font-weight: 400;
+    position: absolute;
+    top: 0px;
+    left: 95px;
+}
+.lha {
+    font-size: 20px;
+    color: gray;
+    position: absolute;
+    top: 90px;
+    left: -50px;
+    white-space: pre;
+}
+.pya {
+    text-decoration: none;
+    color: #0ca3e1;
+    position: absolute;
+    top: 270px;
+    right: 20px;
+}
+
+/*第三*/
+.zk1b {
+    width: 250px;
+    height: 300px;
+    border: 1px solid gray;
+    position: absolute;
+    top: 100px;
+    left: 740px;
+    background-color: white;
+    z-index: 100;
+}
+.zk1b:hover{
+    border: 3px solid #0ca3e1;
+    background-color: linear-gradient(to bottom, #0ca3e1, #ffffff);
+}
+.slb {
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid gray;
+}
+.z1b {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+}
+.pob{
+    font-weight: 400;
+    position: absolute;
+    top: 0px;
+    left: 95px;
+}
+.lhb {
+    font-size: 20px;
+    color: gray;
+    position: absolute;
+    top: 90px;
+    left: -50px;
+    white-space: pre;
+}
+.pyb {
+    text-decoration: none;
+    color: #0ca3e1;
+    position: absolute;
+    top: 270px;
+    right: 20px;
+}
+
+/*第四*/
+.zk1c {
+    width: 250px;
+    height: 300px;
+    border: 1px solid gray;
+    position: absolute;
+    top: 100px;
+    right: 100px;
+    background-color: white;
+    z-index: 100;
+}
+.zk1c:hover{
+    border: 3px solid #0ca3e1;
+    background-color: linear-gradient(to bottom, #0ca3e1, #ffffff);
+}
+.slc {
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid gray;
+}
+.z1c {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+}
+.poc{
+    font-weight: 400;
+    position: absolute;
+    top: 0px;
+    left: 95px;
+}
+.lhc {
+    font-size: 20px;
+    color: gray;
+    position: absolute;
+    top: 90px;
+    left: -50px;
+    white-space: pre;
+}
+.pyc {
+    text-decoration: none;
+    color: #0ca3e1;
+    position: absolute;
+    top: 270px;
+    right: 20px;
+}
+/*按钮样式设计*/
+.slc button {
+    width: 115px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 3px;
+}
+.slc button:hover {
+    background-color: #0ca3e1;
+    color: white;
+}
+.u1 {
+    position: absolute;
+    top: 110px;
+    left: 5px;
+}
+.u2 {
+    position: absolute;
+    top: 110px;
+    right: 5px;
+}
+.u3 {
+    position: absolute;
+    top: 170px;
+    left: 5px;
+}
+.u4 {
+    position: absolute;
+    top: 170px;
+    right: 5px;
+}
+.u5 {
+    position: absolute;
+    top: 230px;
+    left: 5px;
+}
+.u6 {
+    position: absolute;
+    top: 230px;
+    right: 5px;
+}
+.bq {
+    width: 100%;
+    height: 80px;
+    background-color: rgb(0, 0, 0,0.6);
+    position: absolute;
+    top: 1070px;
+}
+.bz {
+    color: white;
+    position: absolute;
+    top: 10px;
+    left: 400px;
+}
